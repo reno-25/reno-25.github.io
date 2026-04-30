@@ -1,52 +1,53 @@
-<!-- Header Animasi -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=4CAF50&center=true&vCenter=true&width=900&lines=Hi+there!+👋;I'm+Moreno+Ryadi;Information+Systems+Student;Software+Engineer+%7C+Data+Enthusiast+%7C+ERP+Systems;Welcome+to+my+GitHub+Profile!)](https://git.io/typing-svg)
-
-🎯 **Aspiring Full-Stack Developer | Data Enthusiast | Problem Solver**  
-
-Welcome to my GitHub! I am a passionate and detail-oriented professional with experience in software development, data analysis, and project management. I love turning ideas into impactful digital solutions and continuously improving my technical and analytical skills.  
+<!-- Header -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=4CAF50&center=true&vCenter=true&width=800&lines=Hi+there!+👋;I'm+Moreno+Ryadi;Full-Stack+Developer+%7C+Data+Enthusiast;Welcome+to+my+GitHub!" />
+</p>
 
 ---
 
-## 🚀 About Me  
-- 🎓 Background in **Information Systems / Computer Science**  
-- 💻 Skilled in **Web Development (JavaScript, React, Node.js, Express, MySQL, MongoDB)**  
-- 📊 Strong in **Data Analysis (SQL, Power BI, Excel, Python)**  
-- 🔍 Passionate about **problem-solving, clean code, and impactful solutions**  
-- 🌱 Currently exploring **Cloud Computing & DevOps**   
+## 👋 About Me
+🎯 Aspiring **Software Developer** & **Data Enthusiast**  
+💡 Passionate about building impactful digital solutions  
+🎓 Information Systems Student  
+💼 Software Engineer Intern at [INFINITIGROUP](https://www.linkedin.com/company/linked-infinitigroup/)
 
 ---
 
-## 📊 GitHub Stats  
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=reno-25&show_icons=true&theme=tokyonight)  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=reno-25&layout=compact&theme=tokyonight)  
-[![My github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=reno-25&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+
+### 🌐 Web Development
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white)
+
+### 🗄️ Database & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=flat&logo=visual-studio-code&logoColor=white)
 
 ---
 
-## 🛠️ Teknologi & Tools
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reno-25&theme=tokyo-night&hide_border=true"/>
+</p>
 
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=reno-25&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reno-25&layout=compact&theme=tokyonight" height="160"/>
+</p>
 
 ---
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
----
+## ✨ Quote
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+</p>
